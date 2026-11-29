@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+cats_and_dogs_filtered/
+cats_and_dogs_filtered.zip
+.DS_Store
+Thumbs.db
